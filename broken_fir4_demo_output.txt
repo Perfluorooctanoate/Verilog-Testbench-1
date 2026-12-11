@@ -1,0 +1,244 @@
+Reading pref.tcl
+
+# 2020.1
+
+# vsim -c -voptargs="+acc" work.fir4_tb -do "run -all; quit -f" 
+# Start time: 15:15:34 on Dec 11,2026
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# //  Questa Sim-64
+# //  Version 2020.1 linux_x86_64 Jan 28 2020
+# //
+# //  Copyright 1991-2020 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  QuestaSim and its associated documentation contain trade
+# //  secrets and commercial or financial information that are the property of
+# //  Mentor Graphics Corporation and are privileged, confidential,
+# //  and exempt from disclosure under the Freedom of Information Act,
+# //  5 U.S.C. Section 552. Furthermore, this information
+# //  is prohibited from disclosure under the Trade Secrets Act,
+# //  18 U.S.C. Section 1905.
+# //
+# Loading work.fir4_tb(fast)
+# Loading work.fir4(fast)
+# run -all
+# FAIL t=66000 x=0 expected=3 got=2
+# FAIL t=126000 x=10 expected=70 got=60
+# FAIL t=136000 x=10 expected=80 got=70
+# FAIL t=146000 x=10 expected=80 got=70
+# FAIL t=156000 x=10 expected=80 got=70
+# FAIL t=166000 x=10 expected=80 got=70
+# FAIL t=176000 x=10 expected=80 got=70
+# FAIL t=186000 x=-128 expected=-58 got=-68
+# FAIL t=196000 x=-128 expected=-472 got=-482
+# FAIL t=206000 x=-128 expected=-886 got=-758
+# FAIL t=216000 x=-128 expected=-1024 got=-896
+# FAIL t=226000 x=127 expected=-769 got=-641
+# FAIL t=236000 x=127 expected=-4 got=124
+# FAIL t=246000 x=127 expected=761 got=634
+# FAIL t=256000 x=127 expected=1016 got=889
+# FAIL t=266000 x=36 expected=925 got=798
+# FAIL t=276000 x=-127 expected=489 got=362
+# FAIL t=286000 x=9 expected=-137 got=-173
+# FAIL t=296000 x=99 expected=-219 got=-92
+# FAIL t=306000 x=13 expected=210 got=201
+# FAIL t=316000 x=-115 expected=230 got=131
+# FAIL t=326000 x=101 expected=-106 got=-119
+# FAIL t=336000 x=18 expected=-11 got=104
+# FAIL t=346000 x=1 expected=243 got=142
+# FAIL t=356000 x=13 expected=171 got=153
+# FAIL t=366000 x=118 expected=178 got=177
+# FAIL t=376000 x=61 expected=455 got=442
+# FAIL t=386000 x=-19 expected=531 got=413
+# FAIL t=396000 x=-116 expected=128 got=67
+# FAIL t=406000 x=-7 expected=-351 got=-332
+# FAIL t=416000 x=-58 expected=-446 got=-330
+# FAIL t=426000 x=-59 expected=-370 got=-363
+# FAIL t=436000 x=-86 expected=-444 got=-386
+# FAIL t=446000 x=-27 expected=-520 got=-461
+# FAIL t=456000 x=119 expected=-279 got=-193
+# FAIL t=466000 x=18 expected=208 got=235
+# FAIL t=476000 x=-113 expected=271 got=152
+# FAIL t=486000 x=-14 expected=-180 got=-198
+# FAIL t=496000 x=-50 expected=-413 got=-300
+# FAIL t=506000 x=-24 expected=-329 got=-315
+# FAIL t=516000 x=-59 expected=-295 got=-245
+# FAIL t=526000 x=92 expected=-207 got=-183
+# FAIL t=536000 x=-67 expected=8 got=67
+# FAIL t=546000 x=45 expected=61 got=-31
+# FAIL t=556000 x=101 expected=127 got=194
+# FAIL t=566000 x=99 expected=470 got=425
+# FAIL t=576000 x=10 expected=655 got=554
+# FAIL t=586000 x=-128 expected=300 got=201
+# FAIL t=596000 x=32 expected=-223 got=-233
+# FAIL t=606000 x=-86 expected=-364 got=-236
+# FAIL t=616000 x=-99 expected=-389 got=-421
+# FAIL t=626000 x=-106 expected=-629 got=-543
+# FAIL t=636000 x=19 expected=-682 got=-583
+# FAIL t=646000 x=13 expected=-347 got=-241
+# FAIL t=656000 x=83 expected=73 got=54
+# FAIL t=666000 x=107 expected=414 got=401
+# FAIL t=676000 x=-43 expected=540 got=457
+# FAIL t=686000 x=2 expected=277 got=170
+# FAIL t=696000 x=-82 expected=-98 got=-55
+# FAIL t=706000 x=29 expected=-254 got=-256
+# FAIL t=716000 x=-49 expected=-206 got=-124
+# FAIL t=726000 x=35 expected=-107 got=-136
+# FAIL t=736000 x=10 expected=-3 got=46
+# FAIL t=746000 x=-54 expected=32 got=-3
+# FAIL t=756000 x=60 expected=-37 got=-47
+# FAIL t=766000 x=-14 expected=14 got=68
+# FAIL t=776000 x=-118 expected=-34 got=-94
+# FAIL t=786000 x=65 expected=-271 got=-257
+# FAIL t=796000 x=-40 expected=-213 got=-95
+# FAIL t=806000 x=120 expected=77 got=12
+# FAIL t=816000 x=-119 expected=186 got=226
+# FAIL t=826000 x=-21 expected=-58 got=-178
+# FAIL t=836000 x=-74 expected=-374 got=-255
+# FAIL t=846000 x=-58 expected=-462 got=-441
+# FAIL t=856000 x=-82 expected=-499 got=-425
+# FAIL t=866000 x=-68 expected=-562 got=-504
+# FAIL t=876000 x=42 expected=-466 got=-384
+# FAIL t=886000 x=11 expected=-149 got=-81
+# FAIL t=896000 x=113 expected=204 got=162
+# FAIL t=906000 x=-123 expected=291 got=280
+# FAIL t=916000 x=79 expected=60 got=-53
+# FAIL t=926000 x=59 expected=40 got=163
+# FAIL t=936000 x=58 expected=349 got=270
+# FAIL t=946000 x=126 expected=556 got=497
+# FAIL t=956000 x=21 expected=632 got=574
+# FAIL t=966000 x=-15 expected=484 got=358
+# FAIL t=976000 x=-39 expected=105 got=84
+# FAIL t=986000 x=98 expected=-43 got=-28
+# FAIL t=996000 x=76 expected=238 got=277
+# FAIL t=1006000 x=-97 expected=386 got=288
+# FAIL t=1016000 x=-113 expected=-78 got=-154
+# FAIL t=1026000 x=-8 expected=-562 got=-465
+# FAIL t=1036000 x=-73 expected=-533 got=-420
+# FAIL t=1046000 x=-97 expected=-453 got=-445
+# FAIL t=1056000 x=92 expected=-426 got=-353
+# FAIL t=1066000 x=91 expected=3 got=100
+# FAIL t=1076000 x=-119 expected=333 got=241
+# FAIL t=1086000 x=73 expected=81 got=-10
+# FAIL t=1096000 x=-48 expected=-95 got=24
+# FAIL t=1106000 x=-41 expected=-85 got=-158
+# FAIL t=1116000 x=81 expected=-113 got=-65
+# FAIL t=1126000 x=-106 expected=-34 got=7
+# FAIL t=1136000 x=12 expected=-104 got=-185
+# FAIL t=1146000 x=-62 expected=-263 got=-157
+# FAIL t=1156000 x=-56 expected=-312 got=-324
+# FAIL t=1166000 x=119 expected=-223 got=-161
+# FAIL t=1176000 x=61 expected=188 got=244
+# FAIL t=1186000 x=18 expected=502 got=383
+# FAIL t=1196000 x=126 expected=482 got=421
+# FAIL t=1206000 x=109 expected=602 got=584
+# FAIL t=1216000 x=57 expected=780 got=654
+# FAIL t=1226000 x=31 expected=655 got=546
+# FAIL t=1236000 x=-45 expected=328 got=271
+# FAIL t=1246000 x=-123 expected=-108 got=-139
+# FAIL t=1256000 x=120 expected=-353 got=-308
+# FAIL t=1266000 x=91 expected=37 got=160
+# FAIL t=1276000 x=73 expected=583 got=463
+# FAIL t=1286000 x=63 expected=675 got=584
+# FAIL t=1296000 x=42 expected=541 got=468
+# FAIL t=1306000 x=88 expected=476 got=413
+# FAIL t=1316000 x=-122 expected=331 got=289
+# FAIL t=1326000 x=-114 expected=-174 got=-262
+# FAIL t=1336000 x=-100 expected=-720 got=-598
+# FAIL t=1346000 x=-6 expected=-770 got=-656
+# FAIL t=1356000 x=38 expected=-394 got=-294
+# FAIL t=1366000 x=115 expected=111 got=117
+# FAIL t=1376000 x=-93 expected=360 got=322
+# FAIL t=1386000 x=47 expected=151 got=36
+# FAIL t=1396000 x=-77 expected=-100 got=-7
+# FAIL t=1406000 x=95 expected=-88 got=-135
+# FAIL t=1416000 x=68 expected=169 got=246
+# FAIL t=1426000 x=-9 expected=403 got=308
+# FAIL t=1436000 x=-53 expected=219 got=151
+# FAIL t=1446000 x=-26 expected=-144 got=-135
+# FAIL t=1456000 x=90 expected=-156 got=-103
+# FAIL t=1466000 x=41 expected=180 got=206
+# FAIL t=1476000 x=-19 expected=348 got=258
+# FAIL t=1486000 x=-38 expected=118 got=77
+# FAIL t=1496000 x=101 expected=-29 got=-10
+# FAIL t=1506000 x=-75 expected=95 got=133
+# FAIL t=1516000 x=-33 expected=7 got=-94
+# FAIL t=1526000 x=121 expected=-102 got=-27
+# FAIL t=1536000 x=68 expected=257 got=290
+# FAIL t=1546000 x=-48 expected=486 got=365
+# FAIL t=1556000 x=42 expected=223 got=155
+# FAIL t=1566000 x=-85 expected=-35 got=13
+# FAIL t=1576000 x=14 expected=-163 got=-205
+# FAIL t=1586000 x=-36 expected=-207 got=-122
+# FAIL t=1596000 x=-102 expected=-253 got=-267
+# FAIL t=1606000 x=-3 expected=-403 got=-367
+# FAIL t=1616000 x=-61 expected=-412 got=-310
+# FAIL t=1626000 x=86 expected=-208 got=-205
+# FAIL t=1636000 x=78 expected=150 got=211
+# FAIL t=1646000 x=103 expected=534 got=448
+# FAIL t=1656000 x=10 expected=639 got=561
+# FAIL t=1666000 x=-74 expected=343 got=240
+# FAIL t=1676000 x=56 expected=-33 got=-43
+# FAIL t=1686000 x=121 expected=77 got=151
+# FAIL t=1696000 x=-72 expected=385 got=329
+# FAIL t=1706000 x=-108 expected=95 got=-26
+# FAIL t=1716000 x=-109 expected=-528 got=-456
+# FAIL t=1726000 x=4 expected=-719 got=-611
+# FAIL t=1736000 x=89 expected=-334 got=-225
+# FAIL t=1746000 x=-37 expected=133 got=129
+# FAIL t=1756000 x=77 expected=237 got=148
+# FAIL t=1766000 x=-39 expected=170 got=207
+# FAIL t=1776000 x=109 expected=186 got=109
+# FAIL t=1786000 x=118 expected=405 got=444
+# FAIL t=1796000 x=-54 expected=588 got=479
+# FAIL t=1806000 x=-74 expected=227 got=109
+# FAIL t=1816000 x=-107 expected=-373 got=-319
+# FAIL t=1826000 x=70 expected=-527 got=-453
+# FAIL t=1836000 x=4 expected=-181 got=-74
+# FAIL t=1846000 x=-9 expected=106 got=36
+# FAIL t=1856000 x=105 expected=160 got=156
+# FAIL t=1866000 x=-76 expected=216 got=225
+# FAIL t=1876000 x=-120 expected=-42 got=-147
+# FAIL t=1886000 x=40 expected=-443 got=-367
+# FAIL t=1896000 x=45 expected=-271 got=-151
+# FAIL t=1906000 x=-57 expected=78 got=38
+# FAIL t=1916000 x=46 expected=50 got=5
+# FAIL t=1926000 x=8 expected=20 got=77
+# FAIL t=1936000 x=28 expected=133 got=87
+# FAIL t=1946000 x=-3 expected=151 got=143
+# FAIL t=1956000 x=41 expected=124 got=96
+# FAIL t=1966000 x=28 expected=170 got=173
+# FAIL t=1976000 x=-122 expected=82 got=41
+# FAIL t=1986000 x=-38 expected=-279 got=-307
+# FAIL t=1996000 x=61 expected=-391 got=-269
+# FAIL t=2006000 x=102 expected=49 got=87
+# FAIL t=2016000 x=112 expected=563 got=502
+# FAIL t=2026000 x=115 expected=818 got=716
+# FAIL t=2036000 x=-70 expected=713 got=601
+# FAIL t=2046000 x=94 expected=341 got=226
+# FAIL t=2056000 x=-6 expected=181 got=251
+# FAIL t=2066000 x=-43 expected=151 got=57
+# FAIL t=2076000 x=26 expected=-27 got=-21
+# FAIL t=2086000 x=-71 expected=-128 got=-85
+# FAIL t=2096000 x=55 expected=-123 got=-149
+# FAIL t=2106000 x=-106 expected=-128 got=-57
+# FAIL t=2116000 x=-64 expected=-288 got=-343
+# FAIL t=2126000 x=38 expected=-417 got=-311
+# FAIL t=2136000 x=-74 expected=-258 got=-194
+# FAIL t=2146000 x=125 expected=-47 got=-85
+# FAIL t=2156000 x=-36 expected=155 got=229
+# FAIL t=2166000 x=-122 expected=71 got=-54
+# FAIL t=2176000 x=120 expected=-229 got=-193
+# FAIL t=2186000 x=126 expected=84 got=206
+# FAIL t=2196000 x=-37 expected=579 got=459
+# FAIL t=2206000 x=-49 expected=338 got=212
+# FAIL t=2216000 x=121 expected=-11 got=26
+# FAIL t=2226000 x=-6 expected=173 got=222
+# FAIL t=2236000 x=97 expected=393 got=272
+# FAIL t=2246000 x=23 expected=417 got=423
+# FAIL t=2256000 x=-95 expected=259 got=162
+# FAIL: 215 errors in 222 checks
+# ** Note: $finish    : fir4_tb.v(80)
+#    Time: 2256 ns  Iteration: 0  Instance: /fir4_tb
+# End time: 15:15:35 on Dec 11,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0

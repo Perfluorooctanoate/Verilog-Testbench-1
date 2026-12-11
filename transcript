@@ -1,0 +1,25 @@
+# vsim -c -voptargs="+acc" work.fir4_tb -do "run -all; quit -f" 
+# Start time: 15:17:10 on Dec 11,2026
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# //  Questa Sim-64
+# //  Version 2020.1 linux_x86_64 Jan 28 2020
+# //
+# //  Copyright 1991-2020 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  QuestaSim and its associated documentation contain trade
+# //  secrets and commercial or financial information that are the property of
+# //  Mentor Graphics Corporation and are privileged, confidential,
+# //  and exempt from disclosure under the Freedom of Information Act,
+# //  5 U.S.C. Section 552. Furthermore, this information
+# //  is prohibited from disclosure under the Trade Secrets Act,
+# //  18 U.S.C. Section 1905.
+# //
+# Loading work.fir4_tb(fast)
+# Loading work.fir4(fast)
+# run -all
+# PASS: 222 checks, 0 errors
+# ** Note: $finish    : fir4_tb.v(80)
+#    Time: 2256 ns  Iteration: 0  Instance: /fir4_tb
+# End time: 15:17:11 on Dec 11,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0

@@ -1,0 +1,66 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.01, Jan 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 d/acct/bedri/fir4_v
+T_opt
+!s110 1797020230
+VKGB^Hn5b0FHU:94F_@9Qn2
+04 7 4 work fir4_tb fast 0
+=1-000ae431a4f1-6b1c5a46-a1af8-3552ba
+o-quiet -auto_acc_if_foreign -work work +acc
+Z1 tCvgOpt 0
+n@_opt
+OL;O;2020.1;71
+vfir4
+Z2 !s110 1797020223
+!i10b 1
+!s100 `9YkR:ESFh<]59clf2Z4i0
+Z3 !s11b Dg1SIo80bB@j0V0VzS_@n1
+Il30FZMIbR=Hdz5^;fDRG91
+Z4 VDg1SIo80bB@j0V0VzS_@n1
+R0
+w1797020218
+8fir4.v
+Ffir4.v
+!i122 8
+L0 4 29
+Z5 OL;L;2020.1;71
+r1
+!s85 0
+31
+Z6 !s108 1797020223.000000
+Z7 !s107 fir4_tb.v|fir4.v|
+Z8 !s90 fir4.v|fir4_tb.v|
+!i113 0
+Z9 o-L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R1
+vfir4_tb
+R2
+!i10b 1
+!s100 c[4=zhA95NgVZj3`IJ[DQ2
+R3
+I_`ej>1?@]V>P2WY?z[?HO1
+R4
+R0
+w1797017932
+8fir4_tb.v
+Ffir4_tb.v
+!i122 8
+L0 6 78
+R5
+r1
+!s85 0
+31
+R6
+R7
+R8
+!i113 0
+R9
+R1
